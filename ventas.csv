@@ -1,0 +1,11 @@
+region,producto,ventas_2024,ventas_2025,clientes_2024,clientes_2025
+Norte,Notebook,125000,138000,85,97
+Centro,Notebook,182000,190500,120,132
+Sur,Notebook,99000,110500,70,83
+Norte,Tablet,76000,82500,60,64
+Centro,Tablet,121000,130000,88,96
+Sur,Tablet,67000,70500,55,59
+Norte,Smartphone,155000,165000,95,103
+Centro,Smartphone,210000,225000,140,152
+Sur,Smartphone,130000,142000,90,97
+Norte,Accesorios,45000,50500,40,45
